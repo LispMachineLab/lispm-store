@@ -53,6 +53,8 @@ App Store takes them from the catalog, never from the package.
 | ~:command~  | the command that opens it, autoloaded by the package                                   |
 | ~:feature~  | instead of ~:command~, for an app running windows of its own: a library that, once loaded, LispM Desktop makes the app ID with ~lispm-desktop-define-app~ from its own side, as it does [[https://github.com/LispMachineLab/lispm-stickies][lispm-stickies]], and unloads when the app is uninstalled |
 | ~:needs~    | optional: programs, libraries and applications it uses beyond Emacs, below             |
+| ~:keywords~ | optional: search words, a list of single-line strings                                  |
+| ~:i18n~     | optional: localized ~:name~, ~:subtitle~, ~:description~ and ~:keywords~ by language tag, ~((zh-Hans :name ... :subtitle ... :description ... :keywords (...)) ...)~ |
 
 ~:package~ is a symbol, for a package from GNU ELPA, NonGNU ELPA or MELPA, or
 ~(PACKAGE :url URL :rev SHA)~ for one from git, at a full 40-character commit SHA (~:lisp-dir DIR~
@@ -144,6 +146,7 @@ entry library enables the renderer when loaded and removes its views and hooks w
 | ~:needs~    | optional: as an app's, installed with it, as Holon's ~holon~                  |
 | ~:program~  | optional: a program no need installs, as Hermes's; greyed out until on ~PATH~ |
 | ~:install~  | optional: the command installing ~:program~, which the App Store shows        |
+| ~:keywords~, ~:i18n~ | optional: as an app's                                                 |
 
 #+begin_src lisp-data
 (hermes
@@ -269,7 +272,7 @@ An item is merged when it keeps these rules:
 - *Code read as yours*: an extension's or skill's code runs with everything Emacs can do.  It must
   do what it says and nothing else, its tools must have the right permission class, and changes
   to the user's data must ask first.
-- *English*, in every file and commit.
+- *English*, in every file and commit, apart from localized fields in ~:i18n~ and ~about/NAME.LANGUAGE.md~.
 
 * License
 
