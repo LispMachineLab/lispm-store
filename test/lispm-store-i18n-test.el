@@ -66,7 +66,7 @@
            (ui (cdr (assq 'lispm-ui items)))
            (pkg (plist-get ui :package)))
       (should (equal (plist-get (cdr pkg) :rev)
-                     "e9f7058e5f2ae4d9723d7a041fa1902d1e9f86ec")))))
+                     "a5ae9a46bf7847ee353206e67fa90ed37c07c1da")))))
 
 (ert-deftest lispm-store-i18n-all-store-items-localized ()
   "Verify every app and extension has `:keywords' and five-language `:i18n'."
