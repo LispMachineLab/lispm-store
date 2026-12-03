@@ -187,7 +187,7 @@
    :author "LispMachineLab"
    :license "AGPL-3.0-or-later"
    :package (lispm-comfyui :url "https://github.com/LispMachineLab/lispm-comfyui"
-                           :rev "ba5c492559f537d415b609faf898aa9af2874b7e")
+                           :rev "c79289f8656517e165cfa163321e40fc0aa23881")
    :command lispm-comfyui
    :requires (lispm-ui)
    :keywords ("comfyui" "image" "generation" "diffusion" "nodes" "workflow" "ai-art")
