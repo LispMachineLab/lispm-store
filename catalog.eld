@@ -315,34 +315,6 @@
           (fr :name "1Password" :subtitle "Mots de passe et codes" :keywords ("Mot de passe" "Mots de passe" "Coffre" "Code" "2FA" "Identifiants" "Connexion")
               :description "Vos coffres 1Password via l'outil op : recherche instantanée, copie d'identifiants, mots de passe et codes à usage unique effacés après 90 s.")))
 
-  (rotom
-   :kind app
-   :name "Rotom"
-   :subtitle "Your models, one address"
-   :category utilities
-   :description "Rotom, a gateway on this machine to the models of the accounts you have, a ChatGPT plan through OpenAI's Codex, xAI's Grok, Kiro, Vercel's AI Gateway, for any program speaking OpenAI's API or Anthropic's, LispM's agents among them, with no API key of its own: its daemon started and stopped, accounts signed in to in the browser, the models listed, and one chosen for LispM's agents."
-   :icon "rotom"
-   :banner "rotom"
-   :about "rotom"
-   :author "LispMachineLab"
-   :license "AGPL-3.0-or-later"
-   :package (lispm-rotom :url "https://github.com/LispMachineLab/lispm-rotom"
-                         :rev "2615800bb9949f9b16aa97214397247a6b3309a8")
-   :command lispm-rotom
-   :requires (lispm-ui)
-   :needs ((program "rotom" :for "reaching the models of your accounts" :cargo "rotom"))
-   :keywords ("llm" "models" "gateway" "proxy" "openai" "anthropic" "chatgpt" "grok")
-   :i18n ((zh-Hans :name "Rotom" :subtitle "统一本地模型网关" :keywords ("模型" "大模型" "网关" "代理" "接口" "人工智能" "API")
-                   :description "本机模型网关：将你的 ChatGPT、Grok、Kiro、Vercel AI Gateway 账号统一暴露为本地 OpenAI 与 Anthropic 接口，无需额外 API 密钥。")
-          (zh-Hant :name "Rotom" :subtitle "統一本機模型閘道" :keywords ("模型" "大型語言模型" "閘道" "代理" "介面" "人工智慧" "API")
-                   :description "本機模型閘道：將你的 ChatGPT、Grok、Kiro、Vercel AI Gateway 帳號統一轉為本機 OpenAI 與 Anthropic 介面，免額外 API 金鑰。")
-          (ja :name "Rotom" :subtitle "手元のAIモデルを1つに" :keywords ("モデル" "ゲートウェイ" "プロキシ" "生成AI" "ローカルAPI" "LLM")
-              :description "ChatGPT、Grok、Kiro等の契約アカウントをローカルのOpenAI/Anthropic互換APIとして束ねるゲートウェイ。APIキー不要でエージェントから利用。")
-          (de :name "Rotom" :subtitle "Ihre Modelle, ein Dienst" :keywords ("Modelle" "KI-Modelle" "Gateway" "Schnittstelle" "Proxy" "LLM")
-              :description "Lokales Modell-Gateway für Ihre Konten bei ChatGPT, Grok, Kiro und Vercel AI Gateway über OpenAI- und Anthropic-kompatible Schnittstellen.")
-          (fr :name "Rotom" :subtitle "Vos modèles, une adresse" :keywords ("Modèles" "Passerelle" "IA" "Interface" "Proxy" "LLM")
-              :description "Passerelle locale vers les modèles de vos comptes ChatGPT, Grok, Kiro et Vercel AI Gateway via les API OpenAI et Anthropic, sans clé API.")))
-
   ;; To chat with.
 
   (erc
@@ -1053,13 +1025,6 @@
    :description "Lets agents talk with SHRDLU in English, in its window: have its hand move the blocks, and ask what is where, what it did and why."
    :file "skills/blocks-world.org"
    :requires (shrdlu))
-
-  (use-rotom
-   :kind skill
-   :name "Use Rotom"
-   :description "Lets agents read where Rotom stands, its daemon, accounts, models and log, renew its tokens, start or restart its daemon and choose the model LispM's agents use; signing in stays yours."
-   :file "skills/use-rotom.org"
-   :requires (rotom))
 
   (check-security
    :kind skill

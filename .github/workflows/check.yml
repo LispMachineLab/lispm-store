@@ -49,8 +49,8 @@ jobs:
       # extensions extend, from their own repositories.
       - uses: actions/checkout@v7
         with:
-          repository: LispMachineLab/lispm-agent
-          path: .deps/lispm-agent
+          repository: LispMachineLab/lispm
+          path: .deps/lispm
       - uses: actions/checkout@v7
         with:
           repository: LispMachineLab/lispm-desktop
@@ -73,6 +73,6 @@ jobs:
           version: ${{ matrix.emacs }}
       - name: Test
         run: >-
-          make test LISPM_AGENT=.deps/lispm-agent/lisp LISPM_DESKTOP=.deps/lispm-desktop/lisp
+          make test LISPM_AGENT=.deps/lispm/agent/lisp LISPM_DESKTOP=.deps/lispm-desktop/lisp
           LISPM_AUTH=.deps/lispm-auth LISPM_KERNEL=.deps/lispm-kernel/lisp
           LISPM_UI=.deps/lispm-ui
