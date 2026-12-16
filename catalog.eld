@@ -259,6 +259,33 @@
           (fr :name "Sécurité" :subtitle "Vérifier les agents" :keywords ("Sécurité" "Audit" "Analyse" "Vulnérabilités" "Permissions" "Protection")
               :description "Inspecte les serveurs MCP et compétences de LispM, Claude Code et Codex : règles, lecture du code Lisp, outils épinglés et base OSV.")))
 
+  (writingwell
+   :kind app
+   :name "WritingWell"
+   :subtitle "English writing studio"
+   :category productivity
+   :description "Two-column zero-LLM English writing studio for Org, Markdown and LaTeX: real-time spelling, grammar and paragraph flow highlights, WordNet synonyms, Ignore All persistence, live preview and a Review pane with a five-axis radar chart and CEFR level guide."
+   :icon "writingwell"
+   :banner "writingwell"
+   :about "writingwell"
+   :author "LispMachineLab"
+   :license "AGPL-3.0-or-later"
+   :package (lispm-writtingwell :url "https://github.com/LispMachineLab/lispm-writtingwell"
+                                :rev "392585f92a791a65ee1f655a4cc3a56b68d6b596")
+   :command lispm-writtingwell
+   :requires (lispm-ui)
+   :keywords ("writing" "grammar" "spelling" "synonyms" "wordnet" "org" "markdown" "latex" "proofreading")
+   :i18n ((zh-Hans :name "WritingWell" :subtitle "离线英文写作工作室" :keywords ("写作" "英文" "语法" "拼写" "同义词" "润色" "校对" "Markdown" "Org")
+                   :description "零 LLM 离线双栏英文写作工作室，支持 Org、Markdown 与 LaTeX：实时拼写、语法与段落逻辑高亮、WordNet 同义词、词条忽略、实时预览，以及带五维雷达图与 CEFR 等级说明的评审面板。")
+          (zh-Hant :name "WritingWell" :subtitle "離線英文寫作工作室" :keywords ("寫作" "英文" "文法" "拼寫" "同義詞" "潤飾" "校對" "Markdown" "Org")
+                   :description "零 LLM 離線雙欄英文寫作工作室，支援 Org、Markdown 與 LaTeX：即時拼寫、文法與段落邏輯高亮、WordNet 同義詞、忽略詞彙、即時預覽，以及含五維雷達圖與 CEFR 等級說明的評審面板。")
+          (ja :name "WritingWell" :subtitle "オフライン英語執筆スタジオ" :keywords ("執筆" "英語" "文法" "スペル" "類語" "校正" "Markdown" "Org")
+              :description "Org・Markdown・LaTeX対応のオフライン英語執筆スタジオ：スペル・文法・論理フローのハイライト、WordNet類語、ライブプレビュー、5軸レーダーチャートとCEFRレベル解説付きレビューパネル。")
+          (de :name "WritingWell" :subtitle "Englisch-Schreibstudio" :keywords ("Schreiben" "Grammatik" "Rechtschreibung" "Synonyme" "Korrektur" "Markdown" "Org")
+              :description "Zweispaltiges Offline-Schreibstudio für Org, Markdown und LaTeX ohne LLM: Rechtschreibung, Grammatik, Textfluss, WordNet-Synonyme, Live-Vorschau sowie Review-Ansicht mit 5-Achsen-Radar und CEFR-Stufe.")
+          (fr :name "WritingWell" :subtitle "Studio d'écriture" :keywords ("Écriture" "Grammaire" "Orthographe" "Synonymes" "Relecture" "Markdown" "Org")
+              :description "Studio d'écriture anglaise hors ligne en deux colonnes pour Org, Markdown et LaTeX : orthographe, grammaire, cohérence, synonymes WordNet, aperçu en direct et panneau Review avec radar à cinq axes et niveau CEFR.")))
+
   (remote
    :kind app
    :name "LispM Remote"
