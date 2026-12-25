@@ -244,7 +244,7 @@
    :author "LispMachineLab"
    :license "AGPL-3.0-or-later"
    :package (lispm-security :url "https://github.com/LispMachineLab/lispm-security"
-                            :rev "cbb9048ce8bdbb1bb1733033fedc3a541341a45d")
+                            :rev "b10f21da042206b547524e85af7381f6d075e6d8")
    :command lispm-security
    :requires (lispm-ui)
    :keywords ("security" "audit" "scanner" "vulnerability" "mcp" "osv" "permissions")
