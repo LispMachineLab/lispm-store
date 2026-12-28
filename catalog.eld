@@ -840,6 +840,32 @@
 
   ;; Extensions: agents for the editor, in AI Harness, then the others.
 
+  (acp
+   :kind extension
+   :name "ACP Agents"
+   :subtitle "ACP coding harnesses"
+   :category ai-harness
+   :description "Connects ACP coding agents (Gemini CLI, OpenCode, Codex, Claude, Copilot, Goose, Qwen, Cursor) to LispM with a Mac OS 9 Platinum UI, per-session MCP, scoped filesystem and terminal callbacks, and persistent sessions."
+   :icon "acp"
+   :banner "acp"
+   :about "acp"
+   :author "LispMachineLab"
+   :license "AGPL-3.0-or-later"
+   :package (lispm-acp :url "https://github.com/LispMachineLab/lispm-acp"
+                       :rev "a348bc378e8ec551868e4f7cf6189e48ebae79de")
+   :feature lispm-acp-agents
+   :keywords ("acp" "agent-client-protocol" "gemini" "opencode" "codex" "copilot" "agent" "ai-harness")
+   :i18n ((zh-Hans :name "ACP Agents" :subtitle "ACP 智能体接入" :keywords ("ACP" "协议" "智能体" "代理" "编程助手" "AI")
+                   :description "通过 Agent Client Protocol 接入 Gemini CLI、OpenCode、Codex、Claude、Copilot、Goose、Qwen、Cursor 等智能体，提供 Mac OS 9 Platinum 界面、每会话 MCP、目录隔离文件与终端及持久化会话。")
+          (zh-Hant :name "ACP Agents" :subtitle "ACP 智慧代理接入" :keywords ("ACP" "協定" "智慧代理" "代理" "程式助手" "AI")
+                   :description "透過 Agent Client Protocol 接入 Gemini CLI、OpenCode、Codex、Claude、Copilot、Goose、Qwen、Cursor 等智慧代理，提供 Mac OS 9 Platinum 介面、每工作階段 MCP、目錄隔離檔案與終端及持久化工作階段。")
+          (ja :name "ACP Agents" :subtitle "ACP コーディングエージェント" :keywords ("ACP" "プロトコル" "エージェント" "コーディング支援" "開発" "AI")
+              :description "Agent Client Protocol で Gemini CLI、OpenCode、Codex、Claude、Copilot、Goose、Qwen、Cursor を LispM に統合。Mac OS 9 Platinum UI、セッション毎の MCP、ディレクトリ制限付きファイル/端末とセッション永続化に対応。")
+          (de :name "ACP Agents" :subtitle "ACP-Agenten für LispM" :keywords ("ACP" "Protokoll" "Agent" "KI-Agent" "Programmierung" "Entwicklung")
+              :description "Bindet ACP-Agenten (Gemini CLI, OpenCode, Codex, Claude, Copilot, Goose, Qwen, Cursor) mit Mac OS 9 Platinum UI, MCP pro Sitzung, begrenztem Dateisystem/Terminal und Sitzungsspeicher in LispM ein.")
+          (fr :name "ACP Agents" :subtitle "Agents ACP pour LispM" :keywords ("ACP" "Protocole" "Agent" "Assistant IA" "Programmation" "Développement")
+              :description "Connecte les agents ACP (Gemini CLI, OpenCode, Codex, Claude, Copilot, Goose, Qwen, Cursor) à LispM avec une interface Mac OS 9 Platinum, MCP par session, fichiers/terminal isolés et sessions persistantes.")))
+
   (hermes
    :kind extension
    :name "Hermes"
