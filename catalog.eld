@@ -852,7 +852,7 @@
    :author "LispMachineLab"
    :license "AGPL-3.0-or-later"
    :package (lispm-acp :url "https://github.com/LispMachineLab/lispm-acp"
-                       :rev "0c9f01ae494e24b3d2ff0c48e05f6a66529e966c")
+                       :rev "9859a6f179779ae7e28223a24d7d50e74887d081")
    :feature lispm-acp-agents
    :keywords ("acp" "agent-client-protocol" "gemini" "opencode" "codex" "copilot" "agent" "ai-harness")
    :i18n ((zh-Hans :name "ACP Agents" :subtitle "ACP 智能体接入" :keywords ("ACP" "协议" "智能体" "代理" "编程助手" "AI")
