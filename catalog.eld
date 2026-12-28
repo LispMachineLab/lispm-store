@@ -244,7 +244,7 @@
    :author "LispMachineLab"
    :license "AGPL-3.0-or-later"
    :package (lispm-security :url "https://github.com/LispMachineLab/lispm-security"
-                            :rev "b10f21da042206b547524e85af7381f6d075e6d8")
+                            :rev "9050974dee138ba310cfb1524e1533d486f14c28")
    :command lispm-security
    :requires (lispm-ui)
    :keywords ("security" "audit" "scanner" "vulnerability" "mcp" "osv" "permissions")
@@ -1014,7 +1014,7 @@
    :author "LispMachineLab"
    :license "AGPL-3.0-or-later"
    :package (lispm-ui :url "https://github.com/LispMachineLab/lispm-ui"
-                      :rev "e2297942b0f927112ccc6aae2f33ce27700361f7")
+                      :rev "fbb441fa1a7e1d787214eed80888577da022761c")
    :feature lispm-ui
    :keywords ("ui" "toolkit" "forms" "dialogs" "widgets" "platinum" "extension")
    :i18n ((zh-Hans :name "LispM UI" :subtitle "LispM 应用界面组件库" :keywords ("界面" "组件库" "对话框" "表单" "工具包" "扩展")
