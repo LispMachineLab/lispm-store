@@ -271,7 +271,7 @@
    :author "Ryan Kung"
    :license "GPL-3.0-or-later"
    :package (lispm-tractatus :url "https://github.com/RyanKung/tractatus.el"
-                              :rev "4f836ce4a02c4eeb4fb0e022d33a8036fabc189a")
+                              :rev "ed3013f866a96ba225912f891f123c337ba5cb24")
    :command lispm-tractatus
    :requires (lispm-ui)
    :emacs 30
