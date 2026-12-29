@@ -259,6 +259,36 @@
           (fr :name "Sécurité" :subtitle "Vérifier les agents" :keywords ("Sécurité" "Audit" "Analyse" "Vulnérabilités" "Permissions" "Protection")
               :description "Inspecte les serveurs MCP et compétences de LispM, Claude Code et Codex : règles, lecture du code Lisp, outils épinglés et base OSV.")))
 
+  (tractatus
+   :kind app
+   :name "Tractatus"
+   :subtitle "Wittgenstein in diagrams"
+   :category productivity
+   :description "Read all 526 propositions of the Tractatus alongside a network you can edit. Compare nested pictures in a matrix and see how changing one link affects the whole."
+   :icon "tractatus"
+   :banner "tractatus"
+   :about "tractatus"
+   :author "Ryan Kung"
+   :license "GPL-3.0-or-later"
+   :package (lispm-tractatus :url "https://github.com/RyanKung/tractatus.el"
+                              :rev "c0fabefed18c8a5781839b77dc994de8bd90753a")
+   :command lispm-tractatus
+   :requires (lispm-ui)
+   :emacs 30
+   :keywords ("Wittgenstein" "logic" "philosophy" "book" "reader" "network" "matrix")
+   :i18n ((zh-Hans :name "逻辑哲学论" :subtitle "在图中读维特根斯坦" :keywords ("Tractatus" "维特根斯坦" "哲学" "逻辑" "网络图" "矩阵")
+                   :description "对照德文原文读完 526 条命题。在网络图里断开一条线，切到矩阵，看看它在各层摹写中的对应位置。")
+          (zh-Hant :name "邏輯哲學論" :subtitle "在圖中讀維根斯坦" :keywords ("Tractatus" "維根斯坦" "哲學" "邏輯" "網路圖" "矩陣")
+                   :description "對照德文原文讀完 526 條命題。在網路圖裡斷開一條線，切到矩陣，看看它在各層摹寫中的對應位置。")
+          (ja :name "論理哲学論考" :subtitle "図で読むウィトゲンシュタイン" :keywords ("Tractatus" "哲学" "論理" "行列" "ウィトゲンシュタイン")
+              :description "ドイツ語の原文と照らし合わせて全526命題を読む。図の矢印を一本消し、行列に切り替えて、入れ子になった図の対応をたどれます。")
+          (de :name "Tractatus" :subtitle "Wittgenstein in Bildern" :keywords ("Logik" "Philosophie" "Wittgenstein" "Netz" "Matrix")
+              :description "Alle 526 Sätze des Tractatus im Original lesen. Einen Pfeil im Netz entfernen und die Änderung in der verschachtelten Matrix verfolgen.")
+          (fr :name "Tractatus" :subtitle "Wittgenstein en images" :keywords ("logique" "philosophie" "Wittgenstein" "réseau" "matrice")
+              :description "Parcourez les 526 propositions du Tractatus en allemand. Retirez une flèche du réseau et suivez la modification dans les blocs de la matrice.")
+          (es :name "Tractatus" :subtitle "Wittgenstein en imágenes" :keywords ("filosofía" "lógica" "Wittgenstein" "red" "matriz")
+              :description "Lee las 526 proposiciones junto al original alemán. Quita una flecha de la red y sigue el cambio en los bloques de la matriz.")))
+
   (writingwell
    :kind app
    :name "WritingWell"
