@@ -1058,6 +1058,32 @@
           (fr :name "LispM UI" :subtitle "Bibliothèque d'interface" :keywords ("Interface" "Boîte de dialogue" "Formulaires" "UI" "Extension")
               :description "La boîte à outils graphique des applications LispM dans tout Emacs : formulaires, alertes, choix et fichiers au style classique ou minibuffer.")))
 
+  (lispm-prolog
+   :kind extension
+   :name "LispM Prolog"
+   :subtitle "Org-mode logic queries"
+   :description "Bounded ISO Prolog queries over LispM Agent's Org workspace (tasks, memory, blackboard, inbox) and Merkle diffs, backed by lispm-kernel's embedded Prolog engine."
+   :icon "lispm-prolog"
+   :banner "lispm-prolog"
+   :about "lispm-prolog"
+   :author "LispMachineLab"
+   :license "AGPL-3.0-or-later"
+   :package (lispm-prolog :url "https://github.com/LispMachineLab/lispm-prolog"
+                          :rev "16d49f3894fb53af7339aeeb524ad5156b22755e"
+                          :lisp-dir "lisp")
+   :feature lispm-prolog
+   :keywords ("prolog" "logic" "org-mode" "dependencies" "knowledge-graph" "extension")
+   :i18n ((zh-Hans :name "LispM Prolog" :subtitle "Org 逻辑推理查询" :keywords ("逻辑编程" "推理" "依赖分析" "知识图谱" "扩展" "Prolog")
+                   :description "基于 lispm-kernel 嵌入式 Prolog 引擎的 Org 工作区逻辑查询扩展：支持任务依赖闭包、环检测、过期笔记追踪与多代理冲突检查。")
+          (zh-Hant :name "LispM Prolog" :subtitle "Org 邏輯推理查詢" :keywords ("邏輯程式" "推理" "相依分析" "知識圖譜" "延伸功能" "Prolog")
+                   :description "基於 lispm-kernel 嵌入式 Prolog 引擎的 Org 工作區邏輯查詢延伸功能：支援任務相依、循環偵測、過期筆記追蹤與多代理衝突檢查。")
+          (ja :name "LispM Prolog" :subtitle "Org論理クエリ拡張" :keywords ("論理プログラミング" "推論" "依存関係" "知識グラフ" "拡張機能" "Prolog")
+              :description "lispm-kernel内蔵PrologエンジンによるOrgワークスペース向け論理クエリ拡張：タスク依存関係、循環検出、古いノート抽出に対応。")
+          (de :name "LispM Prolog" :subtitle "Org-Logikabfragen" :keywords ("Logikprogrammierung" "Abhängigkeiten" "Wissensgraph" "Erweiterung" "Prolog")
+              :description "Begrenzte ISO-Prolog-Abfragen über Org-Aufgaben, Notizen und Merkle-Diffs auf Basis der eingebetteten Prolog-Engine von lispm-kernel.")
+          (fr :name "LispM Prolog" :subtitle "Requêtes logiques Org" :keywords ("Programmation logique" "Dépendances" "Graphe" "Extension" "Prolog")
+              :description "Requêtes ISO Prolog bornées sur l'espace de travail Org de LispM Agent, propulsées par le moteur Prolog intégré à lispm-kernel.")))
+
   ;; Agent roles, LispM Agent's: the App Store does not list them.
 
   (reviewer
