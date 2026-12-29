@@ -1,4 +1,4 @@
-[Tractatus](https://github.com/RyanKung/tractatus) pairs Wittgenstein's 526 propositions
+[Tractatus](https://github.com/RyanKung/tractatus.el) pairs Wittgenstein's 526 propositions
 with a single diagram. Turn a page and the diagram changes what it calls attention to.
 An arrow you removed on an earlier page is still missing.
 
