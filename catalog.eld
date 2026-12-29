@@ -1014,7 +1014,7 @@
    :author "LispMachineLab"
    :license "AGPL-3.0-or-later"
    :package (lispm-ui :url "https://github.com/LispMachineLab/lispm-ui"
-                      :rev "fbb441fa1a7e1d787214eed80888577da022761c")
+                      :rev "4fbdfbb0f339911fc635767a6dff5ca15dc7051f")
    :feature lispm-ui
    :keywords ("ui" "toolkit" "forms" "dialogs" "widgets" "platinum" "extension")
    :i18n ((zh-Hans :name "LispM UI" :subtitle "LispM 应用界面组件库" :keywords ("界面" "组件库" "对话框" "表单" "工具包" "扩展")
