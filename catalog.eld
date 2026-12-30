@@ -187,7 +187,7 @@
    :author "LispMachineLab"
    :license "AGPL-3.0-or-later"
    :package (lispm-comfyui :url "https://github.com/LispMachineLab/lispm-comfyui"
-                           :rev "c79289f8656517e165cfa163321e40fc0aa23881")
+                           :rev "92a069d0333d466ed2a1439eec96b1596d4ac04b")
    :command lispm-comfyui
    :requires (lispm-ui)
    :keywords ("comfyui" "image" "generation" "diffusion" "nodes" "workflow" "ai-art")
@@ -214,7 +214,7 @@
    :author "LispMachineLab"
    :license "AGPL-3.0-or-later"
    :package (lispm-mail :url "https://github.com/LispMachineLab/lispm-mail"
-                        :rev "6459fa74cae632982d344df8bb630c41d00e9ed9"
+                        :rev "9bed823f295d6f98b0ab9966252913ea99b0b6f6"
                         :assets (("lispm-mail-secrets.eld"
                                   :url "https://github.com/LispMachineLab/lispm-mail/releases/download/v0.5.1/lispm-mail-secrets.eld"
                                   :sha256 "37c49f23acebbdbbdea68159bf42ec62712b58b04fd311258612a95e90331b4f")))
@@ -301,7 +301,7 @@
    :author "LispMachineLab"
    :license "AGPL-3.0-or-later"
    :package (lispm-writingwell :url "https://github.com/LispMachineLab/lispm-writingwell"
-                               :rev "e04a8fa888faaafa1602fefe341a6faaffd8072c")
+                               :rev "3acc2ba02946b0cac55edfba765f02e78c8039ca")
    :command lispm-writingwell
    :requires (lispm-ui)
    :keywords ("writing" "grammar" "spelling" "synonyms" "wordnet" "org" "markdown" "latex" "proofreading")
