@@ -1069,7 +1069,7 @@
    :author "LispMachineLab"
    :license "AGPL-3.0-or-later"
    :package (lispm-prolog :url "https://github.com/LispMachineLab/lispm-prolog"
-                          :rev "16d49f3894fb53af7339aeeb524ad5156b22755e"
+                          :rev "5a4558c71356d1d834ac16c53f27ae414a71176e"
                           :lisp-dir "lisp")
    :feature lispm-prolog
    :keywords ("prolog" "logic" "org-mode" "dependencies" "knowledge-graph" "extension")
