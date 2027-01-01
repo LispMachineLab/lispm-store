@@ -882,7 +882,7 @@
    :author "LispMachineLab"
    :license "AGPL-3.0-or-later"
    :package (lispm-acp :url "https://github.com/LispMachineLab/lispm-acp"
-                       :rev "efce588a993b21a29b9b330bf0dbc270c499f53d")
+                       :rev "f37172df4d36378475700cf24d21e60e705bffa6")
    :feature lispm-acp-agents
    :keywords ("acp" "agent-client-protocol" "gemini" "opencode" "codex" "copilot" "agent" "ai-harness")
    :i18n ((zh-Hans :name "ACP Agents" :subtitle "ACP 智能体接入" :keywords ("ACP" "协议" "智能体" "代理" "编程助手" "AI")
@@ -1044,7 +1044,7 @@
    :author "LispMachineLab"
    :license "AGPL-3.0-or-later"
    :package (lispm-ui :url "https://github.com/LispMachineLab/lispm-ui"
-                      :rev "ccbf754067228537872022743c4b322b32e0fe0a")
+                      :rev "23ba9bfbfbb8b0bd257e8390a44a6c1794961558")
    :feature lispm-ui
    :keywords ("ui" "toolkit" "forms" "dialogs" "widgets" "platinum" "extension")
    :i18n ((zh-Hans :name "LispM UI" :subtitle "LispM 应用界面组件库" :keywords ("界面" "组件库" "对话框" "表单" "工具包" "扩展")
